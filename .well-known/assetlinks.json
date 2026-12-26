@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.tapwintharlay.lovesongs",
+        "sha256_cert_fingerprints": ["05:05:F2:1D:EC:C5:62:B3:BA:5B:C6:CC:C7:75:DC:1F:CE:52:78:48:E9:1C:6A:63:A9:CA:85:D1:77:51:BA:E6"]
+      }
+    }]
